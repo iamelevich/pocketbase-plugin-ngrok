@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.14.13](https://github.com/iamelevich/pocketbase-plugin-ngrok/compare/v0.14.12...v0.14.13) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update module golang.ngrok.com/ngrok/v2 to v2.5.0 ([7974606](https://github.com/iamelevich/pocketbase-plugin-ngrok/commit/7974606d7ff0eb5852636f90e5d1b7674a332745))
+* **deps:** update module golang.ngrok.com/ngrok/v2 to v2.5.0 ([183f1e6](https://github.com/iamelevich/pocketbase-plugin-ngrok/commit/183f1e63cf92a114eb64f3257e9a549ec3553b49))
+* **deps:** update module golang.ngrok.com/ngrok/v2 to v2.6.0 ([5cc583f](https://github.com/iamelevich/pocketbase-plugin-ngrok/commit/5cc583f9b6d29ab6988ef84ab8c940dbd3878a16))
+* **deps:** update module golang.ngrok.com/ngrok/v2 to v2.6.0 ([f212304](https://github.com/iamelevich/pocketbase-plugin-ngrok/commit/f212304fff37185a36b48d301a50d8e1fddaa334))
+* **deps:** update module golang.ngrok.com/ngrok/v2 to v2.7.0 ([a72a4ae](https://github.com/iamelevich/pocketbase-plugin-ngrok/commit/a72a4ae98670e3b0a53d757927dce56282c4b1d9))
+* **deps:** update module golang.ngrok.com/ngrok/v2 to v2.7.0 ([a8dd01e](https://github.com/iamelevich/pocketbase-plugin-ngrok/commit/a8dd01e297fb3404bf1f115f7976e013573e4683))
+
 ## [0.14.12](https://github.com/iamelevich/pocketbase-plugin-ngrok/compare/v0.14.11...v0.14.12) (2026-11-11)
 
 
